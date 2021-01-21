@@ -1,0 +1,1 @@
+ImpostersMC is made by Creaous and is a free script. If you paid REAL money for this, you have been deceived.
