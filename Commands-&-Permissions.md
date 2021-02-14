@@ -6,8 +6,6 @@ _**⚠️ All builds marked with -dev at the end are development builds and aren
 /build - Allows the player to build - Perm: ImpostersMC.Build - Added in v1.0.0-beta.4-dev<br>
 ~/start - Starts a game - Perm: ImpostersMC.Hoster - Added in v1.0.0-beta.1~ - Replaced by /imc start<br>
 ~/end - Ends a game - Perm: ImpostersMC.Hoster - Added in v1.0.0-beta.1~ - Replaced by /imc end<br>
-/whoami - Shows all information about the player - Perm: none - Added in v1.0.0-beta.1<br>
-/whoami mini - Shows tasks that the player has - Perm: none - Added in v1.0.0-beta.1<br>
 /imc - Shows the current version and who the script is by - Perm: ImpostersMC.Commands.IMC<br>
 /imc start - Starts the game - Perm: ImpostersMC.Commands.IMC.Start - Added in v1.0.0-beta.4 - To replace /start<br>
 /imc end - Ends the game - Perm: ImpostersMC.Commands.IMC.End - Added in v1.0.0-beta.4 - To replace /end<br>
